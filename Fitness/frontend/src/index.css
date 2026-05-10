@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Physiqo design system — light-first, clean & minimal. All colors HSL. */
+
+@layer base {
+  :root {
+    --background: 220 40% 97%;
+    --foreground: 222 22% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 22% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 22% 11%;
+
+    /* Brand: deep ink + electric energy accent */
+    --primary: 222 47% 11%;
+    --primary-foreground: 210 40% 98%;
+
+    --accent-brand: 152 76% 44%;            /* vibrant emerald */
+    --accent-brand-foreground: 0 0% 100%;
+    --accent-brand-soft: 152 70% 94%;
+
+    --secondary: 210 30% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 210 30% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 210 30% 96%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 78% 58%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 152 70% 40%;
+    --warning: 38 92% 50%;
+
+    --border: 214 25% 91%;
+    --input: 214 25% 91%;
+    --ring: 152 76% 44%;
+
+    --radius: 0.85rem;
+
+    --gradient-hero: linear-gradient(135deg, hsl(150 60% 92%) 0%, hsl(220 70% 94%) 55%, hsl(230 60% 95%) 100%);
+    --gradient-brand: linear-gradient(135deg, hsl(225 80% 62%), hsl(150 65% 55%));
+    --shadow-soft: 0 1px 2px hsl(222 22% 11% / 0.04), 0 8px 24px -12px hsl(222 22% 11% / 0.08);
+    --shadow-card: 0 1px 2px hsl(222 22% 11% / 0.05), 0 12px 40px -16px hsl(222 22% 11% / 0.12);
+    --shadow-glow: 0 10px 40px -10px hsl(152 76% 44% / 0.45);
+    --transition-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222 30% 7%;
+    --foreground: 210 30% 96%;
+
+    --card: 222 28% 10%;
+    --card-foreground: 210 30% 96%;
+
+    --popover: 222 28% 10%;
+    --popover-foreground: 210 30% 96%;
+
+    --primary: 210 30% 96%;
+    --primary-foreground: 222 47% 11%;
+
+    --accent-brand: 152 76% 50%;
+    --accent-brand-foreground: 222 47% 11%;
+    --accent-brand-soft: 152 40% 16%;
+
+    --secondary: 222 22% 14%;
+    --secondary-foreground: 210 30% 96%;
+
+    --muted: 222 22% 14%;
+    --muted-foreground: 215 16% 65%;
+
+    --accent: 222 22% 14%;
+    --accent-foreground: 210 30% 96%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 222 22% 18%;
+    --input: 222 22% 18%;
+    --ring: 152 76% 50%;
+
+    --gradient-hero: radial-gradient(ellipse at top, hsl(152 40% 16%) 0%, hsl(222 30% 7%) 55%);
+    --shadow-card: 0 1px 2px hsl(0 0% 0% / 0.4), 0 12px 40px -16px hsl(0 0% 0% / 0.6);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-feature-settings: "cv11", "ss01";
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Sora', 'Inter', sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer utilities {
+  .bg-hero { background: var(--gradient-hero); }
+  .bg-brand { background: var(--gradient-brand); }
+  .shadow-soft { box-shadow: var(--shadow-soft); }
+  .shadow-card { box-shadow: var(--shadow-card); }
+  .shadow-glow { box-shadow: var(--shadow-glow); }
+  .text-balance { text-wrap: balance; }
+}
